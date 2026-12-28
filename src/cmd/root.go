@@ -32,7 +32,7 @@ var (
 var rootCmd = &cobra.Command{
 	Use:   "cortex [domain]",
 	Short: "A production-grade subdomain resolver and reconnaissance tool",
-	Long: `Cortex is a comprehensive subdomain discovery tool that combines multiple
+	Long: `cortex is a comprehensive subdomain discovery tool that combines multiple
 reconnaissance techniques to find subdomains for a given domain.
 
 Features:

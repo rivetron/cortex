@@ -8,7 +8,7 @@ import (
 var versionCmd = &cobra.Command{
 	Use:   "version",
 	Short: "Print version information",
-	Long:  "Display version, build date, and git commit information for Cortex",
+	Long:  "Display version, build date, and git commit information for cortex",
 	Run: func(cmd *cobra.Command, args []string) {
 		utils.PrintBanner()
 	},

@@ -1,6 +1,6 @@
-# Contributing to Cortex
+# Contributing to cortex
 
-Thank you for considering contributing to **Cortex – Subdomain Discovery & Reconnaissance Tool**! 🚀
+Thank you for considering contributing to **cortex – Subdomain Discovery & Reconnaissance Tool**! 🚀
 Your contributions help improve the project and make it more powerful for security researchers and developers. Please follow the guidelines below to contribute effectively.
 
 ---
@@ -121,7 +121,7 @@ cortex/
 
 ## ✅ Submitting a Pull Request
 
-1. Navigate to the original repository: [Cortex](https://github.com/rivetron/cortex).
+1. Navigate to the original repository: [cortex](https://github.com/rivetron/cortex).
 2. Click on the **New Pull Request** button.
 3. Select your fork and branch, and compare it with the `main` branch.
 4. Add a meaningful **title and description** for your changes.

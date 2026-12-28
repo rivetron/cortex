@@ -47,7 +47,7 @@ jobs:
           # List every commit since the previous version tag
           PREVIOUS_TAG=$(git describe --tags --abbrev=0 --match "v*" "$GITHUB_REF_NAME^" 2>/dev/null || true)
           {
-            echo "# Cortex $GITHUB_REF_NAME 🚀"
+            echo "# cortex $GITHUB_REF_NAME 🚀"
             echo
             echo "## 🔧 Changes"
             echo
